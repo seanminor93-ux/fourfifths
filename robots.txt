@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://fourfifths.seanminor.com/sitemap.xml
